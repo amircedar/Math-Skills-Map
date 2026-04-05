@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lebanese Math Skills Map</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Grades 8-10 Combined Sessions</p>
+      <h1>Lebanese Math Skills Map</h1>
+      <p class="hero-copy">
+        A working template for building the curriculum progression and the mixed-grade teaching flow
+        side by side. Start with the blank structure, then replace sample rows with the real skills.
+      </p>
+      <div class="hero-actions">
+        <button class="tab-button is-active" data-tab="progression">Skill Progression Map</button>
+        <button class="tab-button" data-tab="teaching">Combined-Class Lesson Map</button>
+        <button class="tab-button" data-tab="tracking">Year Tracking</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel is-active" id="progression">
+        <div class="panel-header">
+          <div>
+            <p class="panel-kicker">Part 1</p>
+            <h2>Master Skill Map</h2>
+          </div>
+          <p class="panel-note">
+            Use this table to describe how each mathematical idea grows from Grade 8 to Grade 10.
+          </p>
+        </div>
+
+        <div class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Skill Family</th>
+                <th>Sub-skill / Topic</th>
+                <th>Grade 8 Requirement</th>
+                <th>Grade 9 Extension</th>
+                <th>Grade 10 Extension</th>
+                <th>Prerequisites</th>
+                <th>Linked Later Topics</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="progression-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="teaching">
+        <div class="panel-header">
+          <div>
+            <p class="panel-kicker">Part 2</p>
+            <h2>Combined-Class Teaching Map</h2>
+          </div>
+          <p class="panel-note">
+            This view follows your real teaching sequence: shared launch, Grade 8 branch, Grade 9 branch, Grade 10 finish.
+          </p>
+        </div>
+
+        <div class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Chapter Cluster</th>
+                <th>Common Opening for All Grades</th>
+                <th>Grade 8 Core Explanation</th>
+                <th>Grade 8 Practice Start Point</th>
+                <th>Grade 9 Added Layer</th>
+                <th>Grade 9 Practice Start Point</th>
+                <th>Grade 10 Final Layer</th>
+                <th>Grade 10 Practice Focus</th>
+                <th>MM Exercise Type / Reference</th>
+                <th>Teaching Notes</th>
+              </tr>
+            </thead>
+            <tbody id="teaching-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="tracking">
+        <div class="panel-header">
+          <div>
+            <p class="panel-kicker">Part 3</p>
+            <h2>Year Tracking</h2>
+          </div>
+          <p class="panel-note">
+            Use this simple overview to monitor coverage and identify review needs across the three grades.
+          </p>
+        </div>
+
+        <div class="table-card compact">
+          <table>
+            <thead>
+              <tr>
+                <th>Topic</th>
+                <th>G8 Covered</th>
+                <th>G9 Covered</th>
+                <th>G10 Covered</th>
+                <th>Needs Review</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="tracking-body"></tbody>
+          </table>
+        </div>
+
+        <section class="guide-grid">
+          <article class="guide-card">
+            <h3>How to Fill the Map</h3>
+            <ol>
+              <li>Define the shared mathematical idea.</li>
+              <li>Write the Grade 8 minimum skill.</li>
+              <li>Add the Grade 9 depth.</li>
+              <li>Add the Grade 10 completion layer.</li>
+              <li>Mark the point where each grade branches into practice.</li>
+            </ol>
+          </article>
+          <article class="guide-card">
+            <h3>Suggested Skill Families</h3>
+            <ul>
+              <li>Numbers and operations</li>
+              <li>Powers and roots</li>
+              <li>Algebraic expressions</li>
+              <li>Equations and inequalities</li>
+              <li>Proportionality and percentage</li>
+              <li>Functions and coordinate representation</li>
+              <li>Geometry and measurement</li>
+              <li>Statistics and probability</li>
+            </ul>
+          </article>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
